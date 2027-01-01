@@ -78,6 +78,76 @@
       <p class="widget-disclosure" id="widget-disclosure"></p>
     </section>
 
+    <section class="calc-card" id="calc" aria-labelledby="calc-title">
+      <div class="calc-head">
+        <div class="calc-head-text">
+          <span class="calc-kicker">حساب سعر الوحدة مباشرة</span>
+          <h2 class="calc-title" id="calc-title">حاسبة سعر الوحدة <em>أ مقابل ب</em></h2>
+        </div>
+        <button type="button" class="calc-toggle" id="calc-toggle" aria-expanded="true" aria-controls="calc-body">إخفاء ▴</button>
+      </div>
+      <div class="calc-body" id="calc-body">
+        <div class="calc-units" role="group" aria-label="وحدة الكمية">
+          <button type="button" class="calc-unit" aria-pressed="true" data-unit="count">قطعة</button>
+          <button type="button" class="calc-unit" aria-pressed="false" data-unit="g">جم</button>
+          <button type="button" class="calc-unit" aria-pressed="false" data-unit="kg">كجم</button>
+          <button type="button" class="calc-unit" aria-pressed="false" data-unit="ml">مل</button>
+          <button type="button" class="calc-unit" aria-pressed="false" data-unit="L">لتر</button>
+          <button type="button" class="calc-unit" aria-pressed="false" data-unit="m">م</button>
+        </div>
+
+        <div class="calc-prod calc-prod-a">
+          <div class="calc-prod-head">
+            <span class="calc-tag a" aria-hidden="true">أ</span>
+            <input class="calc-name" id="calc-a-name" type="text" value="iHerb" maxlength="16" dir="auto" autocomplete="off" placeholder="المنتج أ" aria-label="اسم المنتج أ">
+          </div>
+          <div class="calc-fields">
+            <label class="cf"><span>السعر ($)</span><input id="calc-a-price" type="text" inputmode="decimal" dir="ltr" autocomplete="off" placeholder="12.03"></label>
+            <label class="cf"><span>الكمية / الحجم</span><input id="calc-a-qty" type="text" inputmode="decimal" dir="ltr" autocomplete="off" placeholder="100"></label>
+            <label class="cf cf-small"><span>× العبوات (اختياري)</span><input id="calc-a-count" type="text" inputmode="numeric" dir="ltr" autocomplete="off" placeholder="1"></label>
+            <label class="cf cf-ship"><span>الشحن ($)</span><input id="calc-a-ship" type="text" inputmode="decimal" dir="ltr" autocomplete="off" placeholder="0"></label>
+          </div>
+        </div>
+
+        <div class="calc-prod calc-prod-b">
+          <div class="calc-prod-head">
+            <span class="calc-tag b" aria-hidden="true">ب</span>
+            <input class="calc-name" id="calc-b-name" type="text" value="AliExpress" maxlength="16" dir="auto" autocomplete="off" placeholder="المنتج ب" aria-label="اسم المنتج ب">
+          </div>
+          <div class="calc-fields">
+            <label class="cf"><span>السعر ($)</span><input id="calc-b-price" type="text" inputmode="decimal" dir="ltr" autocomplete="off" placeholder="6.51"></label>
+            <label class="cf"><span>الكمية / الحجم</span><input id="calc-b-qty" type="text" inputmode="decimal" dir="ltr" autocomplete="off" placeholder="120"></label>
+            <label class="cf cf-small"><span>× العبوات (اختياري)</span><input id="calc-b-count" type="text" inputmode="numeric" dir="ltr" autocomplete="off" placeholder="1"></label>
+            <label class="cf cf-ship"><span>الشحن ($)</span><input id="calc-b-ship" type="text" inputmode="decimal" dir="ltr" autocomplete="off" placeholder="0"></label>
+          </div>
+        </div>
+
+        <div class="calc-result" id="calc-result" data-state="idle" aria-live="polite">
+          <div class="calc-result-top">
+            <span class="calc-badge" id="calc-badge">مقارنة سعر الوحدة</span>
+            <span class="calc-save" id="calc-save"></span>
+          </div>
+          <div class="calc-lines">
+            <div class="calc-line" id="calc-line-a">
+              <div class="cl-head"><span class="cl-tag a" aria-hidden="true">أ</span><span class="cl-name" id="calc-a-label">iHerb</span><span class="cl-unit" id="calc-a-unit">—</span></div>
+              <div class="cl-sub" id="calc-a-total"></div>
+            </div>
+            <div class="calc-line" id="calc-line-b">
+              <div class="cl-head"><span class="cl-tag b" aria-hidden="true">ب</span><span class="cl-name" id="calc-b-label">AliExpress</span><span class="cl-unit" id="calc-b-unit">—</span></div>
+              <div class="cl-sub" id="calc-b-total"></div>
+            </div>
+          </div>
+          <p class="calc-msg" id="calc-msg">أدخل السعر والكمية لتظهر المقارنة فوراً دون زر. (أرقام أكبر من 0)</p>
+        </div>
+
+        <div class="calc-actions">
+          <button type="button" class="calc-btn calc-btn-example" id="calc-example">تعبئة مثال (فيتامين C، 100 مقابل 120)</button>
+          <button type="button" class="calc-btn" id="calc-reset">مسح</button>
+        </div>
+        <p class="calc-hint">السعر هو إجمالي سعر المنتج (الشحن منفصل)، و× العبوات يضرب الكمية فقط. مثال: 100 قرص × 1 = 100 قطعة. تُحسب النتيجة أثناء الكتابة.</p>
+      </div>
+    </section>
+
     <main>
       <section class="best" id="best" aria-label="أكبر توفير في سعر الوحدة"></section>
       <section class="stats" id="stats" aria-live="polite"></section>
@@ -108,6 +178,7 @@
     </footer>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="calc.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
