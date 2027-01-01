@@ -3,8 +3,8 @@
   "service_name": "دفتر سعر الوحدة",
   "subtitle": "قارن سعر الوحدة — لكل قرص، لكل 100 غ، لكل لوح — قبل أن تشتري.",
   "region": "السعودية · الإمارات · الكويت · قطر · البحرين · عُمان · مصر",
-  "updated_at": "2027-01-01T23:40:00+09:00",
-  "updated_label": "2027-01-01 23:25 KST",
+  "updated_at": "2027-01-02T03:45:00+09:00",
+  "updated_label": "2027-01-02 03:30 KST",
   "pr_notice": "إفصاح عن الإعلان والعمولة: «دفتر سعر الوحدة» صفحة مقارنة تخطط لعرض إعلانات وروابط عمولة (PR).",
   "widget_title": "PR · أداة البحث الرسمية: قريباً",
   "widget_sub": "حالياً اضغط «نسخ الاسم للبحث» في أي منتج ثم الصق الاسم في البحث على iHerb أو AliExpress.",
@@ -12,10 +12,10 @@
   "affiliate_status": "Affiliate links coming soon",
   "affiliate_note": "Affiliate links coming soon — لم ننضم بعد إلى برنامج العمولة لدى iHerb أو AliExpress، لذا لا توجد روابط شراء هنا. الروابط الموجودة تحت «التفاصيل» تشير إلى الصفحات العامة التي قرأنا منها الأسعار (صفحات منتجات iHerb ونتائج بحث AliExpress).",
   "disclosure": "إفصاح عن الإعلان والعمولة: «دفتر سعر الوحدة» يعتمد على دعم القرّاء. نخطط لكسب عمولة من المشتريات المؤهلة عبر برامج العمولة (iHerb وAliExpress Portals) ومن الإعلانات. الترتيب ليس للبيع: يظهر المنتج أرخص فقط عندما يكون سعر الوحدة الذي سجّلناه أقل فعلاً. Affiliate links coming soon.",
-  "price_rule": "طريقة حساب سعر الوحدة: سعر المنتج ÷ حجم العبوة (لكل قرص أو كبسولة، لكل 100 غ أو 100 مل، لكل 10 مل، لكل لوح، لكل فرشاة، لكل كرة، لكل غطاء). الشحن غير محسوب — يعرض iHerb شحناً مجانياً فوق 25 دولاراً، وتختلف تكلفة الشحن وحدوده على AliExpress بحسب الدولة، لذا يظهر الشحن منفصلاً عند الدفع. المبالغ بالعملة المحلية تحويل استرشادي من سعر الدولار بأسعار الصرف الوسطية يوم 2027-01-01، والخصم من بطاقتك يكون بعملة المتجر.",
+  "price_rule": "طريقة حساب سعر الوحدة: سعر المنتج ÷ حجم العبوة (لكل قرص أو كبسولة، لكل 100 غ أو 100 مل، لكل 10 مل، لكل لوح، لكل فرشاة، لكل كرة، لكل غطاء، لكل كيس، لكل قطعة، لكل رأس). الشحن غير محسوب — يعرض iHerb شحناً مجانياً فوق 25 دولاراً، وتختلف تكلفة الشحن وحدوده على AliExpress بحسب الدولة، لذا يظهر الشحن منفصلاً عند الدفع. المبالغ بالعملة المحلية تحويل استرشادي من سعر الدولار بأسعار الصرف الوسطية يوم 2027-01-01، والخصم من بطاقتك يكون بعملة المتجر.",
   "basis_rule": "ما نقارنه: عرض مؤكد من كل متجر للمنتج نفسه. إذا كان المنتج نفسه موجوداً في المتجرين بالعلامة نفسها نطابق العلامة؛ وإذا اختلفت العلامتان تكون المقارنة على الكمية المكتوبة فقط (مثلاً 1000 ملغ من فيتامين C لكل كبسولة) ونذكر ذلك في التفاصيل. المنتجات المؤكدة في متجر واحد فقط تُعلَّم «iHerb فقط» أو «AliExpress فقط» ولا تُحتسب أرخص في أي مكان.",
-  "disclaimer": "قُرئت الأسعار يوم 2027-01-01 (بتوقيت كوريا) وهي لقطة لحظية. تتغير الأسعار وأحجام العبوات والعروض والمخزون كثيراً. تحقق من صفحة المتجر قبل الشراء. تعرض الصفحة أي العرضين كان أرخص للوحدة وقت التحقق، ولا تَعِد بأن السعر الأقل في كل مكان.",
-  "sources": "مصادر الأسعار: صفحات منتجات وبحث iHerb (iherb.com، بالدولار) ونتائج البحث على AliExpress (aliexpress.com، بالدولار)، قُرئت يوم 2027-01-01 بتوقيت كوريا. أسعار الصرف: أسعار exchangerate-api.com الوسطية بتاريخ 2027-01-01.",
+  "disclaimer": "قُرئت الأسعار يومي 2027-01-01 و2027-01-02 (بتوقيت كوريا) وهي لقطة لحظية. تتغير الأسعار وأحجام العبوات والعروض والمخزون كثيراً. تحقق من صفحة المتجر قبل الشراء. تعرض الصفحة أي العرضين كان أرخص للوحدة وقت التحقق، ولا تَعِد بأن السعر الأقل في كل مكان.",
+  "sources": "مصادر الأسعار: صفحات منتجات وبحث iHerb (iherb.com، بالدولار) ونتائج البحث على AliExpress (aliexpress.com، بالدولار)، قُرئت يومي 2027-01-01 و2027-01-02 بتوقيت كوريا. أسعار الصرف: أسعار exchangerate-api.com الوسطية بتاريخ 2027-01-01.",
   "image_notice": "صور المنتجات رسوم توضيحية أُعدّت لهذه الصفحة وليست صوراً للعروض المذكورة، وقد تختلف العلامات أو العبوات.",
   "footer_note": "هذه الصفحة منشورة بالعربية لمتسوقي الخليج والمنطقة. لا علاقة لها بشركات iHerb أو AliExpress أو أي علامة تجارية مذكورة هنا ولا تحظى برعايتها.",
   "lang": "ar",
@@ -516,6 +516,260 @@
      "search_url": "https://www.aliexpress.com/w/wholesale-silicone-stretch-lids.html",
      "checked_at": "2027-01-01 23:25 KST",
      "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01. ظهر طقم آخر من 6 قطع في الصفحة نفسها بسعر 3.69 دولاراً (3 عمليات بيع)، واستخدمنا طقم 2.59 دولاراً."
+    }
+   }
+  },
+  {
+   "id": "biotin-5000",
+   "category": "vitamins",
+   "image": "images/biotin.webp",
+   "title": "بيوتين 5000 ميكروغرام (لكل كبسولة أو كبسولة طرية)",
+   "short": "بيوتين 5000 مكغ",
+   "unit_label": "لكل كبسولة أو كبسولة طرية",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "كلا العرضين يذكران 5000 ميكروغرام من البيوتين لكل كبسولة أو كبسولة طرية. اختيار iHerb هو NOW Foods (علامة أمريكية، 120 كبسولة نباتية) واختيار AliExpress علامة أخرى (Bushaid، 60 كبسولة طرية)، لذا وجه المطابقة هو 5000 ميكروغرام من البيوتين لكل كبسولة وليس العلامة التجارية. البيوتين ليس علاجاً لتساقط الشعر؛ استشر الصيدلي عمّا يناسبك.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, Biotin, 5,000 mcg, 120 Veg Capsules",
+     "pack": "120 كبسولة نباتية",
+     "amount": 120,
+     "price_usd": 10.37,
+     "url": "https://www.iherb.com/pr/now-foods-biotin-5-000-mcg-120-veg-capsules/3319",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "عرض iHerb السعر 10.37 دولاراً والمتوفر في المخزون، وأظهر 0.08 دولار لكل حصة (كبسولة نباتية واحدة). لا نستخدم سعر الاشتراك (9.85 دولارات) ولا عروض السلة."
+    },
+    "aliexpress": {
+     "name": "Bushaid Biotin 5000mcg Softgels Hair Skin Nails Vitamin B7 Keratin Support Energy Non-GMO Gluten Free 60 Softgels 60 Day",
+     "pack": "60 كبسولة طرية",
+     "amount": 60,
+     "price_usd": 16.95,
+     "url": "https://www.aliexpress.com/item/3256812510979308.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-biotin-5000mcg.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-02 مع شحن مجاني؛ 3 عمليات بيع ولا توجد مراجعات بعد وقت التحقق. علامة مختلفة عن اختيار iHerb — وجه المطابقة هو 5000 ميكروغرام من البيوتين لكل كبسولة طرية."
+    }
+   }
+  },
+  {
+   "id": "collagen-peptides",
+   "category": "vitamins",
+   "image": "images/collagen.webp",
+   "title": "بودرة ببتيدات الكولاجين بلا نكهة (لكل 100 غ)",
+   "short": "بودرة ببتيدات الكولاجين",
+   "unit_label": "لكل 100 غ",
+   "unit_base": "weight",
+   "unit_size": 100,
+   "unit_note": "كلاهما بودرة ببتيدات كولاجين متحلّلة بلا نكهة. اختيار iHerb (California Gold Nutrition، النوع الأول والثالث، من البقر) يزن 460 غ، وعرض AliExpress كولاجين ببتيد من أبقار تتغذى على العشب بوزن 567 غ. العلامتان مختلفتان، لذا المقارنة لكل 100 غ من البودرة فقط. حجم الحصة مختلف: عبوة iHerb تذكر حصة 10 غ (مغرفتان، 46 حصة في العبوة)؛ تحقق من حجم المغرفة على ملصق AliExpress.",
+   "offers": {
+    "iherb": {
+     "name": "California Gold Nutrition, Hydrolyzed Collagen Peptides, Type I & III, Unflavored, 1.01 lb (460 g)",
+     "pack": "460 غ",
+     "amount": 460,
+     "price_usd": 22.13,
+     "url": "https://www.iherb.com/pr/california-gold-nutrition-hydrolyzed-collagen-peptides-type-i-iii-unflavored-1-01-lb-460-g/101718",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "عرض iHerb السعر 22.13 دولاراً والمتوفر في المخزون، وأظهر 0.48 دولار لكل حصة (مغرفتان، 10 غ؛ 46 حصة في العبوة). كان يحمل شارة Quality Pick وقت التحقق. لا نستخدم سعر الاشتراك (21.02 دولاراً)."
+    },
+    "aliexpress": {
+     "name": "Grass Fed Bovine Collagen Peptides Powder 567g Hydrolyzed Collagen Protein Unflavored for Hair Skin Nails Daily Beauty Support",
+     "pack": "567 غ",
+     "amount": 567,
+     "price_usd": 38.59,
+     "url": "https://www.aliexpress.com/item/3256813299418147.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-collagen-peptides-powder.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-02 مع شحن مجاني؛ 3 عمليات بيع ولا توجد مراجعات بعد وقت التحقق. علامة مختلفة عن اختيار iHerb — وجه المطابقة هو ببتيدات الكولاجين المتحلّلة بلا نكهة لكل 100 غ."
+    }
+   }
+  },
+  {
+   "id": "zinc-50mg",
+   "category": "vitamins",
+   "image": "images/zinc.webp",
+   "title": "زنك 50 ملغ (لكل قرص)",
+   "short": "زنك 50 ملغ",
+   "unit_label": "لكل قرص",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "كلا العرضين يذكران 50 ملغ من الزنك لكل قرص. اختيار iHerb هو NOW Foods (250 قرصاً) واختيار AliExpress علامة أخرى (100 قرص). بطاقة AliExpress لا تذكر شكل الزنك (مثل غلوكونات أو سترات) — تحقق من الملصق. المكمّلات ليست أدوية؛ استشر الصيدلي عن الكمية المناسبة لك.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, Zinc, 50 mg, 250 Tablets",
+     "pack": "250 قرص",
+     "amount": 250,
+     "price_usd": 9.91,
+     "url": "https://www.iherb.com/pr/now-foods-zinc-50-mg-250-tablets/883",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "عرض iHerb السعر 9.91 دولاراً والمتوفر في المخزون، وأظهر 0.04 دولار لكل حصة (قرص واحد). لا نستخدم سعر الاشتراك (9.41 دولارات)."
+    },
+    "aliexpress": {
+     "name": "Zinc Tablets, Support Immune Function, Antioxidant Defense & Maintain Heart Bone Muscle Condition, Zinc 50mg 100 Tablets",
+     "pack": "100 قرص",
+     "amount": 100,
+     "price_usd": 15.73,
+     "url": "https://www.aliexpress.com/item/3256813076799135.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-zinc-50mg-tablets.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-02؛ 6 عمليات بيع وتقييم 5★ (6 مراجعات). علامة مختلفة عن اختيار iHerb — وجه المطابقة هو 50 ملغ من الزنك لكل قرص."
+    }
+   }
+  },
+  {
+   "id": "aloe-vera-gel",
+   "category": "skincare",
+   "image": "images/aloe-vera-gel.webp",
+   "title": "جل الألوفيرا 99% (لكل 100 غ / 100 مل)",
+   "short": "جل الألوفيرا 99%",
+   "unit_label": "لكل 100 غ / 100 مل",
+   "unit_base": "weight",
+   "unit_size": 100,
+   "unit_note": "كلاهما جل ألوفيرا 99% للوجه والبشرة والشعر. اختيار iHerb هو Lily of the Desert 99% Aloe Vera Gelly (454 غ)، وعرض AliExpress جل ألوفيرا 99% بلا علامة بوزن 300 غ. العلامتان مختلفتان، لذا المقارنة لكل 100 غ كما هو مكتوب. كثافة جل الألوفيرا قريبة من كثافة الماء، لذا فإن لكل 100 غ ولكل 100 مل قابلان للمقارنة تقريباً.",
+   "offers": {
+    "iherb": {
+     "name": "Lily of the Desert, 99% Aloe Vera Gelly, Soothing Moisturizer, 16 oz (454 g)",
+     "pack": "454 غ",
+     "amount": 454,
+     "price_usd": 14.99,
+     "url": "https://www.iherb.com/pr/lily-of-the-desert-99-aloe-vera-gelly-soothing-moisturizer-16-oz-454-g/127082",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "عرض iHerb السعر 14.99 دولاراً والمتوفر في المخزون، وأظهر 0.94 دولار لكل أونصة. لا نستخدم سعر الاشتراك (14.24 دولاراً)."
+    },
+    "aliexpress": {
+     "name": "Pure Aloe Vera Gel (300G) - 99% Natural for Face, Hair & Body, Sunburn Relief & Hydration, Non-Sticky",
+     "pack": "300 غ",
+     "amount": 300,
+     "price_usd": 8.25,
+     "url": "https://www.aliexpress.com/item/3256808657626405.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-aloe-vera-gel-99.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-02؛ 183 عملية بيع وتقييم 4.9★ (24 مراجعة). ظهرت البطاقة أيضاً بسعر 7.85 دولارات للقطعة عند شراء قطعتين أو أكثر — ولم نستخدمه."
+    }
+   }
+  },
+  {
+   "id": "silicone-food-bag",
+   "category": "home",
+   "image": "images/silicone-food-bag.webp",
+   "title": "كيس طعام سيليكون قابل لإعادة الاستخدام، حجم الساندويتش (لكل كيس)",
+   "short": "أكياس سيليكون للطعام",
+   "unit_label": "لكل كيس",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "اختيار iHerb كيس واحد من Stasher بحجم الساندويتش (15 أونصة سائلة / 450 مل، سيليكون بلاتيني)؛ وعرض AliExpress عبوة من 10 قطع من أكياس سيليكون قابلة لإعادة الاستخدام للمجمد بأحجام مختلفة. المقارنة لكل كيس فقط — تحقق من الأحجام في عبوة AliExpress قبل الاختيار.",
+   "offers": {
+    "iherb": {
+     "name": "Stasher, Reusable Silicone Food Bag, Sandwich Size, Aqua, 15 fl oz (450 ml)",
+     "pack": "كيس 450 مل",
+     "amount": 1,
+     "price_usd": 8.01,
+     "url": "https://www.iherb.com/pr/stasher-reusable-silicone-food-bag-sandwich-size-aqua-15-fl-oz-450-ml/85813",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "عرض iHerb الكيس بسعر 8.01 دولارات (خصم 38% من السعر الأصلي 12.99 دولاراً) ضمن عروض Deal يوم 2027-01-02. السعر المقارن هو سعر العرض؛ والسعر الأصلي 12.99 دولاراً للكيس. لا نستخدم أسعار الاشتراك."
+    },
+    "aliexpress": {
+     "name": "10 Pack Dishwasher Safe Reusable Bags Silicone, Leakproof Reusable Freezer Bags, BPA Free Food Storage Bags",
+     "pack": "10 أكياس",
+     "amount": 10,
+     "price_usd": 8.99,
+     "url": "https://www.aliexpress.com/item/3256810437701005.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-silicone-food-storage-bag-reusable.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-02؛ 53 عملية بيع وتقييم 4.7★ (7 مراجعات). ظهرت البطاقة أيضاً بسعر 8.55 دولارات للعبوة عند شراء عبوتين أو أكثر — ولم نستخدمه."
+    }
+   }
+  },
+  {
+   "id": "sponge-cloths",
+   "category": "home",
+   "image": "images/sponge-cloths.webp",
+   "title": "أقمشة إسفنجية سويدية للمطبخ (لكل قطعة)",
+   "short": "أقمشة إسفنجية سويدية",
+   "unit_label": "لكل قطعة",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "كلاهما أقمشة إسفنجية من السليلوز قابلة لإعادة الاستخدام للمطبخ. عبوة iHerb من If You Care (5 قطع، 20 × 17 سم، 70% سليلوز و30% قطن)؛ وعرض AliExpress 10 قطع من أقمشة Swedish من لبّ الخشب. العلامتان والمقاسان مختلفان، لذا المقارنة لكل قطعة فقط.",
+   "offers": {
+    "iherb": {
+     "name": "If You Care, Reusable Sponge Cloths, 5 Cloths, 8\" x 6.75\" (20 cm x 17 cm) Each",
+     "pack": "5 قطع",
+     "amount": 5,
+     "price_usd": 5.85,
+     "url": "https://www.iherb.com/pr/if-you-care-reusable-sponge-cloths-5-cloths-8-x-6-75-20-cm-x-17-cm-each/104947",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "عرض iHerb السعر 5.85 دولارات والمتوفر في المخزون، وأظهر 1.17 دولاراً لكل قطعة. لا نستخدم سعر الاشتراك (5.56 دولارات)."
+    },
+    "aliexpress": {
+     "name": "10Pc Dishcloth Magic Cleaning Cloth Kitchen Absorbent Rag Towel Cellulose Swedish Dishcloth Wood Pulp Sponge Reusable Dish Cloth",
+     "pack": "10 قطع",
+     "amount": 10,
+     "price_usd": 9.19,
+     "url": "https://www.aliexpress.com/item/3256806199480349.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-swedish-dishcloth-sponge-cloth.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-02؛ 116 عملية بيع وتقييم 4.8★ (28 مراجعة). ذكرت البطاقة خيار 10 قطع."
+    }
+   }
+  },
+  {
+   "id": "toothbrush-heads",
+   "category": "home",
+   "image": "images/toothbrush-heads.webp",
+   "title": "رؤوس فرش أسنان بديلة متوافقة مع Oral-B iO (لكل رأس)",
+   "short": "رؤوس فرش أسنان Oral-B iO",
+   "unit_label": "لكل رأس",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "من AliExpress فقط. يعرض iHerb فرش أسنان (منها فرش Oral-B التي تعمل بالبطارية) لكن دون رؤوس بديلة لسلسلة Oral-B iO عند التحقق يوم 2027-01-02، كما أن «Plus Ultra Eco-Friendly Brush Heads» على iHerb تناسب مقبضاً مختلفاً وليست قابلة للمقارنة، لذا لا نعرض سعراً من iHerb. بطاقة AliExpress عبوة من 4 رؤوس بديلة متوافقة مع مقابض Oral-B iO — وهي رؤوس من طرف ثالث وليست من صنع Oral-B.",
+   "offers": {
+    "aliexpress": {
+     "name": "4 8 12 Pack Toothbrushes Head, Compatible with Oral B iO 2/3/4/5/6/7/8/9/10 Series Electric Toothbrush Replacement Brush Heads",
+     "pack": "4 رؤوس",
+     "amount": 4,
+     "price_usd": 4.79,
+     "url": "https://www.aliexpress.com/item/3256810520470744.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-toothbrush-heads-oral-b-4-pack.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "بطاقة بحث AliExpress بالدولار يوم 2027-01-02: 4.79 دولارات مع عبارة «4 قطع، 1.2 دولار للقطعة»؛ أكثر من 8 آلاف عملية بيع وتقييم 4.9★ (804 مراجعات). يعرض المنتج أيضاً عبوات 8 و12 رأساً — والمقارن هنا سعر عبوة 4 رؤوس."
+    }
+   }
+  },
+  {
+   "id": "rose-water-toner",
+   "category": "skincare",
+   "image": "images/rose-water.webp",
+   "title": "تونر ماء الورد للوجه (لكل 100 مل)",
+   "short": "تونر ماء الورد",
+   "unit_label": "لكل 100 مل",
+   "unit_base": "volume",
+   "unit_size": 100,
+   "unit_note": "كلاهما تونر ماء ورد للوجه مصنوع من الورد الدمشقي. اختيار iHerb هو Heritage Store Rosewater Refreshing Facial Splash (237 مل، ماء ورد بسيط لجميع أنواع البشرة)؛ وعرض AliExpress تونر ماء ورد دمشقي (هيدروسول) بحجم 400 مل. العلامتان والتركيبتان مختلفتان، لذا المقارنة لكل 100 مل فقط — اقرأ قائمة المكونات إن كانت بشرتك حساسة.",
+   "offers": {
+    "iherb": {
+     "name": "Heritage Store, Rosewater Refreshing Facial Splash, 8 fl oz (237 ml)",
+     "pack": "237 مل",
+     "amount": 237,
+     "price_usd": 11.53,
+     "url": "https://www.iherb.com/pr/heritage-store-rosewater-refreshing-facial-splash-8-fl-oz-237-ml/55685",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "عرض iHerb السعر 11.53 دولاراً والمتوفر في المخزون، وأظهر 1.44 دولار لكل أونصة سائلة. لا نستخدم سعر الاشتراك (10.95 دولارات)."
+    },
+    "aliexpress": {
+     "name": "Rose Water Facial Toner 400ml Rose Water Damask Rose Hydrosol Brighten Skin Tone Rose Hydrosol Facial Toner Organic Rose Petals Essence Essential Oil",
+     "pack": "400 مل",
+     "amount": 400,
+     "price_usd": 14.98,
+     "url": "https://www.aliexpress.com/item/3256806929765531.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-rose-water-facial-toner.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-02؛ 27 عملية بيع ولا توجد مراجعات بعد وقت التحقق. لم تذكر البطاقة علامة تجارية."
     }
    }
   }

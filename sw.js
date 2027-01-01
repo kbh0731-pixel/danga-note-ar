@@ -1,5 +1,5 @@
 /* Unit Price Note service worker — static shell + data cache */
-var CACHE = "unit-price-note-ar-v2";
+var CACHE = "unit-price-note-ar-v3";
 var ASSETS = [
   "./",
   "index.html",
@@ -22,6 +22,14 @@ var ASSETS = [
   "images/laundry-sheets.webp",
   "images/wool-dryer-balls.webp",
   "images/silicone-lids.webp",
+  "images/biotin.webp",
+  "images/collagen.webp",
+  "images/zinc.webp",
+  "images/aloe-vera-gel.webp",
+  "images/silicone-food-bag.webp",
+  "images/sponge-cloths.webp",
+  "images/toothbrush-heads.webp",
+  "images/rose-water.webp",
   "fonts/NotoSansArabic.woff2"
 ];
 
