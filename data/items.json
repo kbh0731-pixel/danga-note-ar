@@ -1,0 +1,523 @@
+{
+ "meta": {
+  "service_name": "دفتر سعر الوحدة",
+  "subtitle": "قارن سعر الوحدة — لكل قرص، لكل 100 غ، لكل لوح — قبل أن تشتري.",
+  "region": "السعودية · الإمارات · الكويت · قطر · البحرين · عُمان · مصر",
+  "updated_at": "2027-01-01T23:40:00+09:00",
+  "updated_label": "2027-01-01 23:25 KST",
+  "pr_notice": "إفصاح عن الإعلان والعمولة: «دفتر سعر الوحدة» صفحة مقارنة تخطط لعرض إعلانات وروابط عمولة (PR).",
+  "widget_title": "PR · أداة البحث الرسمية: قريباً",
+  "widget_sub": "حالياً اضغط «نسخ الاسم للبحث» في أي منتج ثم الصق الاسم في البحث على iHerb أو AliExpress.",
+  "widget_disclosure": "لم ننضم إلى أي برنامج عمولة بعد. Affiliate links coming soon — لا توجد روابط شراء مفعّلة في هذه الصفحة.",
+  "affiliate_status": "Affiliate links coming soon",
+  "affiliate_note": "Affiliate links coming soon — لم ننضم بعد إلى برنامج العمولة لدى iHerb أو AliExpress، لذا لا توجد روابط شراء هنا. الروابط الموجودة تحت «التفاصيل» تشير إلى الصفحات العامة التي قرأنا منها الأسعار (صفحات منتجات iHerb ونتائج بحث AliExpress).",
+  "disclosure": "إفصاح عن الإعلان والعمولة: «دفتر سعر الوحدة» يعتمد على دعم القرّاء. نخطط لكسب عمولة من المشتريات المؤهلة عبر برامج العمولة (iHerb وAliExpress Portals) ومن الإعلانات. الترتيب ليس للبيع: يظهر المنتج أرخص فقط عندما يكون سعر الوحدة الذي سجّلناه أقل فعلاً. Affiliate links coming soon.",
+  "price_rule": "طريقة حساب سعر الوحدة: سعر المنتج ÷ حجم العبوة (لكل قرص أو كبسولة، لكل 100 غ أو 100 مل، لكل 10 مل، لكل لوح، لكل فرشاة، لكل كرة، لكل غطاء). الشحن غير محسوب — يعرض iHerb شحناً مجانياً فوق 25 دولاراً، وتختلف تكلفة الشحن وحدوده على AliExpress بحسب الدولة، لذا يظهر الشحن منفصلاً عند الدفع. المبالغ بالعملة المحلية تحويل استرشادي من سعر الدولار بأسعار الصرف الوسطية يوم 2027-01-01، والخصم من بطاقتك يكون بعملة المتجر.",
+  "basis_rule": "ما نقارنه: عرض مؤكد من كل متجر للمنتج نفسه. إذا كان المنتج نفسه موجوداً في المتجرين بالعلامة نفسها نطابق العلامة؛ وإذا اختلفت العلامتان تكون المقارنة على الكمية المكتوبة فقط (مثلاً 1000 ملغ من فيتامين C لكل كبسولة) ونذكر ذلك في التفاصيل. المنتجات المؤكدة في متجر واحد فقط تُعلَّم «iHerb فقط» أو «AliExpress فقط» ولا تُحتسب أرخص في أي مكان.",
+  "disclaimer": "قُرئت الأسعار يوم 2027-01-01 (بتوقيت كوريا) وهي لقطة لحظية. تتغير الأسعار وأحجام العبوات والعروض والمخزون كثيراً. تحقق من صفحة المتجر قبل الشراء. تعرض الصفحة أي العرضين كان أرخص للوحدة وقت التحقق، ولا تَعِد بأن السعر الأقل في كل مكان.",
+  "sources": "مصادر الأسعار: صفحات منتجات وبحث iHerb (iherb.com، بالدولار) ونتائج البحث على AliExpress (aliexpress.com، بالدولار)، قُرئت يوم 2027-01-01 بتوقيت كوريا. أسعار الصرف: أسعار exchangerate-api.com الوسطية بتاريخ 2027-01-01.",
+  "image_notice": "صور المنتجات رسوم توضيحية أُعدّت لهذه الصفحة وليست صوراً للعروض المذكورة، وقد تختلف العلامات أو العبوات.",
+  "footer_note": "هذه الصفحة منشورة بالعربية لمتسوقي الخليج والمنطقة. لا علاقة لها بشركات iHerb أو AliExpress أو أي علامة تجارية مذكورة هنا ولا تحظى برعايتها.",
+  "lang": "ar",
+  "dir": "rtl"
+ },
+ "ui": {
+  "updated_prefix": "آخر تحقق للأسعار",
+  "currency_label": "اعرض السعر المحلي بعملة",
+  "cat_label": "تصفية حسب الفئة",
+  "best_title": "أكبر توفير في سعر الوحدة",
+  "best_em": "أفضل 3",
+  "best_hint": "اضغط للانتقال إلى المنتج",
+  "stat_all": "الكل",
+  "stat_iherb": "iHerb أرخص",
+  "stat_ali": "AliExpress أرخص",
+  "stat_single": "متجر واحد فقط",
+  "sort_label": "ترتيب",
+  "sort_save": "أكبر توفير للوحدة",
+  "sort_pct": "أكبر نسبة توفير",
+  "sort_cat": "حسب الفئة",
+  "badge_iherb": "iHerb أرخص",
+  "badge_ali": "AliExpress أرخص",
+  "badge_same": "سعر الوحدة نفسه",
+  "badge_ih_only": "iHerb فقط",
+  "badge_ae_only": "AliExpress فقط",
+  "saved_per": "توفير",
+  "pack_label": "العبوة",
+  "copy_btn": "نسخ الاسم للبحث",
+  "detail_open": "التفاصيل ▾",
+  "detail_close": "إغلاق ▴",
+  "detail_per": "سعر الوحدة",
+  "detail_pack": "العبوة",
+  "detail_price": "السعر",
+  "detail_checked": "وقت التحقق",
+  "detail_other": "المتجر الآخر",
+  "detail_none": "لا يوجد سعر مطابق في المتجر الآخر — انظر الملاحظة أدناه.",
+  "detail_view_ih": "اعرض في iHerb ↗",
+  "detail_view_ae": "اعرض في AliExpress ↗",
+  "detail_soon": "الرابط قريباً",
+  "detail_basis": "وجه المقارنة",
+  "detail_rule": "قاعدة سعر الوحدة",
+  "detail_warn": "ملاحظة السعر",
+  "toast_copied": "تم نسخ الاسم. الصقه في البحث على iHerb أو AliExpress.",
+  "toast_fail": "لم ينجح النسخ — اكتب هذا الاسم في بحث المتجر:",
+  "toast_soon": "روابط الشراء غير مفعّلة بعد. Affiliate links coming soon.",
+  "micro_checked": "لقطة سعر",
+  "micro_local": "تقريباً",
+  "local_note": "≈ المبالغ المحلية استرشادية، محوّلة من الدولار بأسعار الصرف الوسطية يوم 2027-01-01.",
+  "unit_price_word": "سعر الوحدة",
+  "approx_prefix": "≈",
+  "not_counted": "لا تُحتسب أرخص (متجر واحد فقط)",
+  "compare_line": "مؤكد في المتجرين"
+ },
+ "categories": [
+  {
+   "id": "all",
+   "label": "الكل"
+  },
+  {
+   "id": "vitamins",
+   "label": "فيتامينات ومكمّلات"
+  },
+  {
+   "id": "skincare",
+   "label": "العناية والاستخدام اليومي"
+  },
+  {
+   "id": "home",
+   "label": "المنزل والأدوات"
+  }
+ ],
+ "fx": {
+  "base": "USD",
+  "date": "2027-01-01",
+  "source": "exchangerate-api.com (mid-market rates, updated 2027-01-01 00:02 UTC)",
+  "rates": {
+   "USD": 1,
+   "SAR": 3.75,
+   "AED": 3.6725,
+   "KWD": 0.312347,
+   "QAR": 3.64,
+   "BHD": 0.376,
+   "OMR": 0.384497,
+   "EGP": 53.362408
+  },
+  "currencies": [
+   {
+    "code": "USD",
+    "label": "US$ (USD)",
+    "sym": "$",
+    "dec": 2
+   },
+   {
+    "code": "SAR",
+    "label": "ر.س (السعودية)",
+    "sym": "ر.س",
+    "dec": 1
+   },
+   {
+    "code": "AED",
+    "label": "د.إ (الإمارات)",
+    "sym": "د.إ",
+    "dec": 1
+   },
+   {
+    "code": "KWD",
+    "label": "د.ك (الكويت)",
+    "sym": "د.ك",
+    "dec": 2
+   },
+   {
+    "code": "QAR",
+    "label": "ر.ق (قطر)",
+    "sym": "ر.ق",
+    "dec": 1
+   },
+   {
+    "code": "BHD",
+    "label": "د.ب (البحرين)",
+    "sym": "د.ب",
+    "dec": 2
+   },
+   {
+    "code": "OMR",
+    "label": "ر.ع (عُمان)",
+    "sym": "ر.ع",
+    "dec": 2
+   },
+   {
+    "code": "EGP",
+    "label": "ج.م (مصر)",
+    "sym": "ج.م",
+    "dec": 1
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "vitamin-c-1000",
+   "category": "vitamins",
+   "image": "images/vitamin-c.webp",
+   "title": "فيتامين C 1000 ملغ (لكل قرص)",
+   "short": "فيتامين C 1000 ملغ",
+   "unit_label": "لكل قرص أو كبسولة",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "فيتامين C عادي بتركيز 1000 ملغ لكل قرص أو كبسولة. اختيار iHerb هو Nature's Bounty (علامة أمريكية) واختيار AliExpress علامة أخرى؛ لذلك وجه المقارنة هو 1000 ملغ من فيتامين C المكتوبة على الكبسولة، وليس العلامة التجارية. المكمّلات ليست أدوية؛ استشر الصيدلي عمّا يناسبك.",
+   "offers": {
+    "iherb": {
+     "name": "Nature's Bounty, Vitamin C, 1,000 mg, 100 Caplets",
+     "pack": "100 قرص",
+     "amount": 100,
+     "price_usd": 12.03,
+     "url": "https://www.iherb.com/pr/nature-s-bounty-vitamin-c-1-000-mg-100-caplets/67786",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 12.03 دولاراً والمتوفر في المخزون، وأظهر 0.12 دولار لكل حصة (قرص واحد). لا نستخدم سعر الاشتراك (11.43 دولاراً) ولا عروض السلة."
+    },
+    "aliexpress": {
+     "name": "Vitamin C 1000 Mg – with Citrus, Rosehip, Immune Support, Collagen Production, Skin Health, Antioxidant, 120 Capsules",
+     "pack": "120 كبسولة",
+     "amount": 120,
+     "price_usd": 6.51,
+     "url": "https://www.aliexpress.com/item/3256809177738961.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-vitamin-c-1000mg-capsules.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ 187 عملية بيع وتقييم 4.5★. غالباً ما تحتوي عروض AliExpress على خيارات متعددة — تأكد أن الخيار الذي تختاره هو 120 كبسولة."
+    }
+   }
+  },
+  {
+   "id": "vitamin-d3-5000",
+   "category": "vitamins",
+   "image": "images/vitamin-d3.webp",
+   "title": "فيتامين D3 5000 وحدة دولية (لكل كبسولة طرية)",
+   "short": "فيتامين D3 5000",
+   "unit_label": "لكل كبسولة طرية",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "كلا العرضين يذكران 5000 وحدة دولية (125 ميكروغراماً) من فيتامين D3 لكل كبسولة طرية، لذا يمكن المقارنة كبسولة بكبسولة. 5000 وحدة دولية جرعة يومية عالية ولا تناسب الجميع؛ استشر الطبيب أو الصيدلي أولاً.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, High Potency Vitamin D-3, 5,000 IU, 240 Softgels",
+     "pack": "240 كبسولة طرية",
+     "amount": 240,
+     "price_usd": 10.85,
+     "url": "https://www.iherb.com/pr/now-foods-high-potency-vitamin-d-3-5-000-iu-240-softgels/22335",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 10.85 دولاراً وأظهر 0.05 دولار لكل حصة (كبسولة واحدة). لا نستخدم سعر الاشتراك."
+    },
+    "aliexpress": {
+     "name": "Vitamin D3 5,000 IU Softgels for Natural Bone, Immune, Muscle & Teeth Health Support with High Potency D3, Adults, 60 Softgels",
+     "pack": "60 كبسولة طرية",
+     "amount": 60,
+     "price_usd": 9.69,
+     "url": "https://www.aliexpress.com/item/3256812958666766.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-vitamin-d3-2000-iu-softgels.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ 3 عمليات بيع. علامة مختلفة عن اختيار iHerb — وجه المطابقة هو 5000 وحدة دولية لكل كبسولة."
+    }
+   }
+  },
+  {
+   "id": "magnesium-glycinate",
+   "category": "vitamins",
+   "image": "images/magnesium.webp",
+   "title": "مغنيسيوم غليسينات (لكل قرص أو كبسولة)",
+   "short": "مغنيسيوم غليسينات",
+   "unit_label": "لكل قرص أو كبسولة",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "الملصقان مختلفان: NOW تذكر 100 ملغ من المغنيسيوم العنصري لكل قرص، بينما يذكر عرض AliExpress 500 ملغ من غليسينات المغنيسيوم لكل كبسولة دون ذكر المقدار العنصري. المقارنة هنا لكل قرص/كبسولة فقط — تحقق من المغنيسيوم العنصري على الملصق قبل الاختيار.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, Magnesium Glycinate, 180 Tablets (100 mg per Tablet)",
+     "pack": "180 قرص",
+     "amount": 180,
+     "price_usd": 19.59,
+     "url": "https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/88819",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 19.59 دولاراً وأظهر 0.22 دولار لكل حصة (قرصان). كان يحمل شارة الأكثر مبيعاً على iHerb وقت التحقق."
+    },
+    "aliexpress": {
+     "name": "Chelated Magnesium Glycinate 500mg, Supports Muscle, Heart, and Nerve Health, Nutritional Supplement, 120 Capsules",
+     "pack": "120 كبسولة",
+     "amount": 120,
+     "price_usd": 8.85,
+     "url": "https://www.aliexpress.com/item/3256812212729234.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-magnesium-glycinate-capsules.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ 30 عملية بيع وتقييم 5★ (6 مراجعات)."
+    }
+   }
+  },
+  {
+   "id": "omega3-fish-oil",
+   "category": "vitamins",
+   "image": "images/omega3.webp",
+   "title": "زيت السمك أوميغا-3 1000 ملغ (لكل كبسولة طرية)",
+   "short": "زيت سمك أوميغا-3 1000",
+   "unit_label": "لكل كبسولة طرية",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "كلا العرضين زيت سمك بتركيز 1000 ملغ لكل كبسولة طرية، لذا المقارنة كبسولة بكبسولة. لم تُذكر كميات EPA/DHA لكل كبسولة في بطاقة AliExpress — تحقق منها على الملصق إن كانت تهمك.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, Omega-3 Fish Oil, Molecularly Distilled, 1,000 mg, 200 Softgels",
+     "pack": "200 كبسولة طرية",
+     "amount": 200,
+     "price_usd": 13.22,
+     "url": "https://www.iherb.com/pr/now-foods-omega-3-fish-oil-molecularly-distilled-1-000-mg-200-softgels/323",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 13.22 دولاراً وأظهر 0.13 دولار لكل حصة (كبسولتان). لا نستخدم سعر الاشتراك."
+    },
+    "aliexpress": {
+     "name": "Fish Oil 1000 Mg | Omega 3 + EPA & DHA | Brain Heart Joints Skin and Immune Support | 120 Count Non-GMO Softgels Supplements",
+     "pack": "120 كبسولة طرية",
+     "amount": 120,
+     "price_usd": 8.85,
+     "url": "https://www.aliexpress.com/item/3256812047292551.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-omega-3-fish-oil-1000mg-softgels.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ 49 عملية بيع وتقييم 4.9★ (15 مراجعة)."
+    }
+   }
+  },
+  {
+   "id": "vaseline-healing-jelly",
+   "category": "skincare",
+   "image": "images/vaseline.webp",
+   "title": "فازلين هيلينغ جيلي الأصلي (لكل 100 غ / 100 مل)",
+   "short": "فازلين هيلينغ جيلي",
+   "unit_label": "لكل 100 غ / 100 مل",
+   "unit_base": "weight",
+   "unit_size": 100,
+   "unit_note": "نفس العلامة ونفس المنتج (فازلين)، مع اختلاف حجم العبوة. عبوة iHerb معلّبة بالوزن (212 غ) وعرض AliExpress بالحجم (100 مل)؛ نقارن لكل 100 غ أو 100 مل كما هو مكتوب. كثافة الفازلين قريبة من كثافة الماء، لذا الرقمان قابلان للمقارنة تقريباً.",
+   "offers": {
+    "iherb": {
+     "name": "Vaseline, Healing Jelly Original, 7.5 oz (212 g)",
+     "pack": "212 غ",
+     "amount": 212,
+     "price_usd": 5.64,
+     "url": "https://www.iherb.com/pr/vaseline-healing-jelly-original-7-5-oz-212-g/133530",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 5.64 دولاراً وأظهر 0.75 دولار لكل أونصة. لا نستخدم سعر الاشتراك."
+    },
+    "aliexpress": {
+     "name": "Vaseline 100% Pure Petroleum Jelly Original Skin Protectant 100ml",
+     "pack": "100 مل",
+     "amount": 100,
+     "price_usd": 9.65,
+     "url": "https://www.aliexpress.com/item/3256811870767910.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-vaseline-petroleum-jelly.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ 25 عملية بيع وتقييم 5★ (6 مراجعات)."
+    }
+   }
+  },
+  {
+   "id": "dove-beauty-bar",
+   "category": "skincare",
+   "image": "images/dove-soap.webp",
+   "title": "صابونة دوف بيوتي بار الحساسة (لكل 100 غ)",
+   "short": "صابونة دوف",
+   "unit_label": "لكل 100 غ",
+   "unit_base": "weight",
+   "unit_size": 100,
+   "unit_note": "نفس العلامة؛ عبوة iHerb فيها 4 قطع بوزن 106 غ، وعرض AliExpress هو القطعة البيضاء الحساسة 135 غ. المقارنة لكل 100 غ من الصابون، لذا لا يؤثر اختلاف حجم القطعة. تحقق من اسم الخيار في AliExpress (العرض يتضمن روائح متعددة).",
+   "offers": {
+    "iherb": {
+     "name": "Dove, Beauty Bar Soap, Sensitive, Fragrance Free, 4 Bars, 3.75 oz (106 g) Each",
+     "pack": "4 × 106 غ",
+     "amount": 424,
+     "price_usd": 11.94,
+     "url": "https://www.iherb.com/pr/dove-beauty-bar-soap-sensitive-fragrance-free-4-bars-3-75-oz-106-g-each/92498",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 11.94 دولاراً وأظهر 2.99 دولار لكل قطعة (0.75 دولار لكل أونصة). لا نستخدم سعر الاشتراك."
+    },
+    "aliexpress": {
+     "name": "Dove Soap 135g x 10ea (Sensitive Bar White Bar)",
+     "pack": "10 × 135 غ",
+     "amount": 1350,
+     "price_usd": 40.86,
+     "url": "https://www.aliexpress.com/item/3256809700843615.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-dove-beauty-bar-soap.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ عبوة من 10 قطع. ظهر عرض آخر لقطعة واحدة (7.39 دولاراً) لكنه خيار مختلف؛ المقارنة هنا على عبوة 10 قطع."
+    }
+   }
+  },
+  {
+   "id": "cosrx-snail-96",
+   "category": "skincare",
+   "image": "images/cosrx-essence.webp",
+   "title": "سيروم COSRX سنيل 96 موسين باور، 100 مل",
+   "short": "سيروم COSRX سنيل 96",
+   "unit_label": "لكل 10 مل",
+   "unit_base": "volume",
+   "unit_size": 10,
+   "unit_note": "من iHerb فقط. البحث في AliExpress عن هذا السيروم يوم 2027-01-01 لم يُظهر سوى عروض مقلّدة بلا علامة تحمل «snail 96» (مثل SANLIVNA وOEING) وليست منتج COSRX؛ لذا لا نعتبرها نفس المنتج ولا نعرض سعراً من AliExpress.",
+   "offers": {
+    "iherb": {
+     "name": "CosRx, Advanced Snail 96 Mucin Power Essence, 3.38 fl oz (100 ml)",
+     "pack": "100 مل",
+     "amount": 100,
+     "price_usd": 25.0,
+     "url": "https://www.iherb.com/pr/cosrx-advanced-snail-96-mucin-power-essence-3-38-fl-oz-100-ml/77208",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 25.00 دولاراً وأظهر 7.40 دولار لكل أونصة سائلة."
+    }
+   }
+  },
+  {
+   "id": "boj-relief-sun",
+   "category": "skincare",
+   "image": "images/boj-sunscreen.webp",
+   "title": "واقي شمس Beauty of Joseon Relief Sun SPF50+ PA++++، 50 مل",
+   "short": "واقي شمس Beauty of Joseon",
+   "unit_label": "لكل 10 مل",
+   "unit_base": "volume",
+   "unit_size": 10,
+   "unit_note": "من AliExpress فقط. يوم 2027-01-01 أظهر البحث في iHerb سيرومات وكريمات أخرى من Beauty of Joseon لكن دون واقي Relief Sun، لذا لا نعرض سعراً من iHerb. عرض AliExpress هو أنبوب Relief Sun بحجم 50 مل من بائع في كوريا.",
+   "offers": {
+    "aliexpress": {
+     "name": "Beauty of Joseon – Relief Sun : Rice + Probiotic SPF50+ PA++++ – (50ml), Korean skin care",
+     "pack": "50 مل",
+     "amount": 50,
+     "price_usd": 15.3,
+     "url": "https://www.aliexpress.com/item/3256812119090231.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-beauty-of-joseon-relief-sun.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ 13 عملية بيع. ظهرت بطاقة أخرى بعرض مشابه بسعر 4.33 دولاراً دون ذكر الحجم ولم نستخدمها."
+    }
+   }
+  },
+  {
+   "id": "bamboo-toothbrush",
+   "category": "home",
+   "image": "images/bamboo-toothbrush.webp",
+   "title": "فرشاة أسنان من الخيزران (لكل فرشاة)",
+   "short": "فرش أسنان الخيزران",
+   "unit_label": "لكل فرشاة",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "علامات وأنواع شعيرات مختلفة: عبوة iHerb بشعيرات ناعمة مضافة إليها الفحم، وعرض AliExpress طقم من 10 فرش خيزران بالفحم. المقارنة لكل فرشاة فقط.",
+   "offers": {
+    "iherb": {
+     "name": "SmartLifeCo, Bamboo Toothbrushes, Charcoal Infused, 12 Pack",
+     "pack": "12 فرشاة",
+     "amount": 12,
+     "price_usd": 9.44,
+     "url": "https://www.iherb.com/pr/smartlifeco-bamboo-toothbrushes-charcoal-infused-12-pack/156424",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 9.44 دولاراً وأظهر 0.79 دولار لكل فرشاة."
+    },
+    "aliexpress": {
+     "name": "10Pcs Health Low Carbon Environmental Protection Bamboo Charcoal Toothbrush",
+     "pack": "10 فرش",
+     "amount": 10,
+     "price_usd": 1.33,
+     "url": "https://www.aliexpress.com/item/3256809857952261.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-bamboo-toothbrush.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ أكثر من ألف عملية بيع وتقييم 4.9★ (127 مراجعة)."
+    }
+   }
+  },
+  {
+   "id": "laundry-detergent-sheets",
+   "category": "home",
+   "image": "images/laundry-sheets.webp",
+   "title": "ألواح مسحوق غسيل الملابس (لكل لوح)",
+   "short": "ألواح مسحوق الغسيل",
+   "unit_label": "لكل لوح",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "كلاهما ألواح مسحوق مركّز يُستخدم لوح لكل غسلة. من iHerb ألواح Ecos النباتية بلا عطور، وعرض AliExpress عبوة 60 لوحاً بلا علامة. المقارنة لكل لوح؛ وقد يختلف عدد الغسلات التي يغطيها اللوح بحسب المنتج.",
+   "offers": {
+    "iherb": {
+     "name": "Ecos, Plant Powered Laundry Detergent Sheets, Free & Clear, 50 Sheets",
+     "pack": "50 لوح",
+     "amount": 50,
+     "price_usd": 14.68,
+     "url": "https://www.iherb.com/pr/ecos-ecos-plant-powered-laundry-detergent-sheets-free-clear-50-sheets/145388",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 14.68 دولاراً وأظهر 0.29 دولار لكل لوح. لا نستخدم سعر الاشتراك."
+    },
+    "aliexpress": {
+     "name": "Laundry Detergent Sheets Paper Strips 60pcs, Laundry Washing Sheets for Travel, Laundromat, Dorms, Camping, Natural",
+     "pack": "60 لوح",
+     "amount": 60,
+     "price_usd": 5.71,
+     "url": "https://www.aliexpress.com/item/3256809083811237.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-laundry-detergent-sheets.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01؛ 120 عملية بيع وتقييم 4.7★ (19 مراجعة). ذكرت البطاقة خيار 60 قطعة."
+    }
+   }
+  },
+  {
+   "id": "wool-dryer-balls",
+   "category": "home",
+   "image": "images/wool-dryer-balls.webp",
+   "title": "كرات الصوف لتجفيف الملابس (لكل كرة)",
+   "short": "كرات الصوف للتجفيف",
+   "unit_label": "لكل كرة",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "علامات مختلفة: Molly's Suds (3 كرات على iHerb) مقابل طقم بلا علامة على AliExpress. بطاقة AliExpress تذكر 6 قطع بسعر 0.92 دولاراً للقطعة، وهي الخيار المقارن هنا — الخيارات الأصغر أغلى للكرة. المقارنة لكل كرة فقط.",
+   "offers": {
+    "iherb": {
+     "name": "Molly's Suds, Wool Dryer Balls, 3 Balls",
+     "pack": "3 كرات",
+     "amount": 3,
+     "price_usd": 15.0,
+     "url": "https://www.iherb.com/pr/molly-s-suds-wool-dryer-balls-3-balls/72600",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "عرض iHerb السعر 15.00 دولاراً وأظهر 5.00 دولارات لكل كرة. لا نستخدم سعر الاشتراك."
+    },
+    "aliexpress": {
+     "name": "1/3/6/12pcs Wool Drying Balls Reusable For Clothes Softener Antistatic Home Washing Machine Supplies",
+     "pack": "6 كرات",
+     "amount": 6,
+     "price_usd": 5.49,
+     "url": "https://www.aliexpress.com/item/3256810253125434.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-wool-dryer-balls.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "بطاقة بحث AliExpress بالدولار يوم 2027-01-01: 5.49 دولاراً مع عبارة «6 قطع، 0.92 دولار للقطعة»؛ 674 عملية بيع وتقييم 4.9★ (88 مراجعة)."
+    }
+   }
+  },
+  {
+   "id": "silicone-stretch-lids",
+   "category": "home",
+   "image": "images/silicone-lids.webp",
+   "title": "أغطية سيليكون المطاطية للأوعية، طقم 6 قطع (لكل غطاء)",
+   "short": "أغطية سيليكون المطاطية",
+   "unit_label": "لكل غطاء",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "من AliExpress فقط. لم نجد في قسم المنزل على iHerb عرضاً مشابهاً لأغطية السيليكون المطاطية عند التحقق يوم 2027-01-01، لذا لا نعرض سعراً من iHerb. بطاقة AliExpress طقم من 6 أغطية دائرية مطاطية.",
+   "offers": {
+    "aliexpress": {
+     "name": "6Pcs Food Grade Silicone Preservation Cover Reusable Airtight Food Universal Dish Stretch Round Lids For Kitchen Accessories",
+     "pack": "6 أغطية",
+     "amount": 6,
+     "price_usd": 2.59,
+     "url": "https://www.aliexpress.com/item/3256813692171523.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-silicone-stretch-lids.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "السعر كما ظهر في بطاقة نتائج البحث على AliExpress بالدولار يوم 2027-01-01. ظهر طقم آخر من 6 قطع في الصفحة نفسها بسعر 3.69 دولاراً (3 عمليات بيع)، واستخدمنا طقم 2.59 دولاراً."
+    }
+   }
+  }
+ ]
+}
