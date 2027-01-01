@@ -1,5 +1,5 @@
 /* Unit Price Note service worker — static shell + data cache */
-var CACHE = "unit-price-note-ar-v3";
+var CACHE = "unit-price-note-ar-v4";
 var ASSETS = [
   "./",
   "index.html",

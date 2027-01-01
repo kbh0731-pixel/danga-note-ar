@@ -67,7 +67,10 @@
   "unit_price_word": "سعر الوحدة",
   "approx_prefix": "≈",
   "not_counted": "لا تُحتسب أرخص (متجر واحد فقط)",
-  "compare_line": "مؤكد في المتجرين"
+  "compare_line": "مؤكد في المتجرين",
+  "stale_badge": "يحتاج إعادة تحقق",
+  "stale_hint": "مرّ 7 أيام أو أكثر على آخر تحقق من السعر. تأكد من السعر الحالي قبل الشراء.",
+  "micro_sources": "المصدر: iHerb · AliExpress"
  },
  "categories": [
   {
